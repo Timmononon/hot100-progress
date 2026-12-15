@@ -8,3 +8,5 @@ for _ in range(n):
     if key not in seen:
         seen[key] = []
     seen[key].append(str)
+
+print(len(seen))
