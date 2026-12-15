@@ -10,3 +10,5 @@ for i in range(n):
         res.append(seen[need],i)
 
     seen[numsi[i]] = i
+print(len(res))
+print(*res)
