@@ -10,4 +10,4 @@ for _ in range(n):
     seen[key].append(str)
 
 print(len(seen))
-for x in seen.item()
+for x in seen.item():
