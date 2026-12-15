@@ -1,6 +1,10 @@
 {
   "version": 1,
   "problems": {
+    "1": {
+      "status": "已通过",
+      "updatedAt": "2026-12-15"
+    },
     "15": {
       "status": "已通过",
       "updatedAt": "2026-11-17"
